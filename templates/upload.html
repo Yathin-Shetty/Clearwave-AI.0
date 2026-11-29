@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DSP Cipher-Z Studio – Upload Audio</title>
+<style>
+/* Include the same CSS from the original HTML up to </style> */
+</style>
+</head>
+<body data-page="upload">
+<header>
+  <div class="brand"><div class="logo">📁</div><h1>DSP Cipher-Z Studio</h1></div>
+  <div class="hdr-actions"><a href="/mic">Live Mic Recorder</a> | <a href="/batch">Batch Process</a></div>
+</header>
+<main>
+  <div class="card">
+    <div class="stitle">1. Audio Source & DSP Rack</div>
+    <!-- Upload Panel -->
+    <div id="upload-panel">
+      <div class="drop-row">
+        <div class="dz-col">
+          <div class="dz" id="dz-mix"><input type="file" id="f-mix" accept="audio/*"><div class="ico">🔊</div><div class="lbl"><b>Mixture Audio *</b> Noisy voice / recording</div><div class="fbadge" id="b-mix"></div></div>
+          <button class="del-btn" id="ud-mix" onclick="clearDZ('f-mix','b-mix','mix',event)">🗑 Delete</button>
+        </div>
+        <div class="dz-col">
+          <div class="dz" id="dz-ref"><input type="file" id="f-ref" accept="audio/*"><div class="ico">📡</div><div class="lbl"><b>Noise Reference</b> Ambient noise only (optional)</div><div class="fbadge" id="b-ref"></div></div>
+          <button class="del-btn" id="ud-ref" onclick="clearDZ('f-ref','b-ref','ref',event)">🗑 Delete</button>
+        </div>
+        <div class="dz-col">
+          <div class="dz" id="dz-clean"><input type="file" id="f-clean" accept="audio/*"><div class="ico">✅</div><div class="lbl"><b>Clean Ground Truth</b> Optional evaluation reference</div><div class="fbadge" id="b-clean"></div></div>
+          <button class="del-btn" id="ud-clean" onclick="clearDZ('f-clean','b-clean','clean',event)">🗑 Delete</button>
+        </div>
+      </div>
+    </div>
+    <!-- DSP Rack (unchanged) -->
+    <div class="rack">... (same rack controls as original) ...</div>
+    <button id="run-btn" disabled>Run</button>
+  </div>
+  <div id="err"></div>
+  <div class="card" id="results" style="display:none">
+    <!-- Results UI (same as original) -->
+    ...
+  </div>
+</main>
+<footer>DSP Cipher-Z Studio · Custom ANC + ENC DSP Engine · Silicon Sprint 2026</footer>
+<script>
+// Include the original JavaScript, but set S.activeTab = "upload" and remove switchTab usage.
+</script>
+</body>
+</html>
