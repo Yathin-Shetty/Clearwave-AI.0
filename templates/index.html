@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Clearwave DSP Demo</title>
+    <style>
+        body {font-family:Arial,Helvetica,sans-serif; margin:2rem;}
+        .msg {margin:1rem 0; padding:.8rem; border-radius:4px;}
+        .msg.success {background:#e6ffea; color:#2b7a2b;}
+        .msg.error   {background:#ffe6e6; color:#a12b2b;}
+    </style>
+</head>
+<body>
+    <h1>Clearwave – Noise‑suppression UI</h1>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, text in messages %}
+          <div class="msg {{category}}">{{ text|safe }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="post" enctype="multipart/form-data">
+        <label>Mixture (noisy) WAV file (required):<br>
+            <input type="file" name="mixture" accept=".wav" required>
+        </label><br><br>
+
+        <label>Reference WAV file (optional, for phase‑2):<br>
+            <input type="file" name="reference" accept=".wav">
+        </label><br><br>
+
+        <button type="submit">Run DSP &amp; Recover</button>
+    </form>
+
+    {% if recovered_url %}
+        <hr>
+        <a href="{{ recovered_url }}">⬇️ Download recovered audio</a>
+    {% endif %}
+</body>
+</html>
