@@ -1,5 +1,5 @@
 """
-app.py — Clearwave-AI.0 (ANC + ENC Audio Workstation)
+app.py — DSP Cipher-Z Studio (ANC + ENC Audio Workstation)
 """
 
 import os
@@ -833,7 +833,7 @@ footer{text-align:center;padding:16px;font-size:.72rem;color:var(--muted);border
   </div>
 </main>
 
-<footer>Clearwave-AI.0 · Custom ANC + ENC DSP Engine · Silicon Sprint 2026</footer>
+<footer>DSP Cipher-Z Studio · Custom ANC + ENC DSP Engine · Silicon Sprint 2026</footer>
 
 <script>
 const S = {
@@ -1313,5 +1313,5 @@ document.getElementById("run-btn").addEventListener("click", async () => {
 """
 
 if __name__ == "__main__":
-    print("Clearwave-AI.0 → http://localhost:5000")
+    print("DSP Cipher-Z Studio → http://localhost:5000")
     app.run(host="0.0.0.0", port=5000, debug=False)
