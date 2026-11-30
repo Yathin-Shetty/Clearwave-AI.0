@@ -1,6 +1,6 @@
-# Clearwave AI – DSP Cipher‑Z Demo
+# Clearwave-AI.0
 
-This repository contains the **Clearwave AI** project – a signal‑recovery demo built for the Silicon Sprint 2026 DSP track.  The core algorithm is implemented in `solution.py` and can be exercised via a simple Flask web UI.
+This repository contains the **Clearwave-AI.0** project – a signal‑recovery demo built for the Silicon Sprint 2026 DSP track.  The core algorithm is implemented in `solution.py` and can be exercised via the **Clearwave-AI.0** Flask web UI.
 
 ---
 
@@ -57,9 +57,9 @@ The script prints SNR statistics and writes the enhanced WAV to `<output.wav>`.
 
 ## License & attribution
 
-- **Authors**: Yatin Shetty (primary) – all algorithmic choices, implementation, and evaluation performed manually, with limited assistance from AI‑suggested code snippets.
-- **Disclaimer**: Portions of the implementation were generated with AI‑assist tools; the core signal‑processing logic, parameter tuning, and validation were done by the author.
-- **License**: MIT – see `LICENSE` (if added) for details.
+- **Authors**: **Yatin Shetty** and **Darshan** – all algorithmic choices, implementation, and evaluation were performed collaboratively by both authors, with limited assistance from AI‑suggested code snippets.
+- **Disclaimer**: Portions of the implementation were generated with AI‑assist tools; the core signal‑processing logic, parameter tuning, and validation were done by the authors.
+- **License**: MIT – see `LICENSE` for details.
 
 ---
 
@@ -74,4 +74,4 @@ Feel free to fork the repo, open issues, or submit pull requests.  Typical contr
 
 ## Contact
 
-For questions or collaboration, reach out to **Yatin Shetty** (e‑mail or GitHub).
+For questions or collaboration, reach out to **Yatin Shetty** or **Darshan** (e‑mail or GitHub).

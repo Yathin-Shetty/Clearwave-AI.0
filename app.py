@@ -1,5 +1,5 @@
 """
-app.py — DSP Cipher-Z Studio (ANC + ENC Audio Workstation)
+app.py — Clearwave-AI.0 (ANC + ENC Audio Workstation)
 """
 
 import os
@@ -434,7 +434,7 @@ HTML = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DSP Cipher-Z Studio · ANC + ENC Audio Enhancer</title>
+<title>Clearwave-AI.0 · ANC + ENC Audio Enhancer</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -651,7 +651,7 @@ footer{text-align:center;padding:16px;font-size:.72rem;color:var(--muted);border
       </svg>
     </div>
     <div>
-      <h1>DSP Cipher-Z Studio</h1>
+      <h1>Clearwave-AI.0</h1>
       <small>ANC (NLMS) + ENC (MCRA Decision-Directed Wiener) · Silicon Sprint 2026</small>
     </div>
   </div>
@@ -833,7 +833,7 @@ footer{text-align:center;padding:16px;font-size:.72rem;color:var(--muted);border
   </div>
 </main>
 
-<footer>DSP Cipher-Z Studio · Custom ANC + ENC DSP Engine · Silicon Sprint 2026</footer>
+<footer>Clearwave-AI.0 · Custom ANC + ENC DSP Engine · Silicon Sprint 2026</footer>
 
 <script>
 const S = {
@@ -1313,5 +1313,5 @@ document.getElementById("run-btn").addEventListener("click", async () => {
 """
 
 if __name__ == "__main__":
-    print("DSP Cipher-Z Studio → http://localhost:5000")
+    print("Clearwave-AI.0 → http://localhost:5000")
     app.run(host="0.0.0.0", port=5000, debug=False)
