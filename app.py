@@ -1307,7 +1307,7 @@ document.getElementById("run-btn").addEventListener("click", async () => {
   if (path.startsWith('/mic')) switchTab(document.querySelector('.tab[onclick*="\'mic\'"]'), 'mic');
   else if (path.startsWith('/batch')) switchTab(document.querySelector('.tab[onclick*="\'batch\'"]'), 'batch');
 })();
-
+</script>
 </body>
 </html>
 """
