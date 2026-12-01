@@ -71,7 +71,10 @@ Feel free to fork the repo, open issues, or submit pull requests.  Typical contr
 - Optimising the NLMS step size or exploring alternative adaptive filters.
 
 ---
+## Demo of the application
+https://clearwave-ai-0.onrender.com
 
+---
 ## Contact
 
 For questions or collaboration, reach out to **Yatin Shetty** or **Darshan** (e‑mail or GitHub).
